@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>دليل طالب تجارة إنجلش</title>
 <meta name="claude:search" content="دليل طالب تجارة إنجلش: موقع يجمع شرح وملفات مواد سنة أولى من بلاي ليستات وقنوات يوتيوب: محاسبة، إدارة، اقتصاد، قانون، سياسة، ماث، ومكافحة الفساد. تختار المادة أو تبحث بالاسم وتفتح الرابط على يوتيوب. شكله مرتب بأقسام وكروت ويناسب الموبايل.">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,8 +14,8 @@
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-html{background:#fff;color-scheme:light}
-body{margin:0;background:#fff;color:var(--ink);font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7}
 main{max-width:860px;margin:0 auto;padding:28px 16px 56px}
 h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.25;margin:0 0 6px;font-weight:700;color:var(--accent)}
 .sub{color:var(--muted);margin:0 0 22px}
@@ -54,17 +54,17 @@ h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.25;margin:0 0 6px;font-weigh
 .pomo{position:fixed;inset-inline-start:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:8px;padding:8px 12px;background:var(--surface);border:2px solid var(--accent);border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.15);z-index:20;font-size:.85rem}
 .pomo b{font-size:1.05rem;min-width:3.2em;text-align:center}
 .pomo button{border:0;border-radius:50%;width:30px;height:30px;background:var(--tag-bg);color:#fff;font-size:.9rem;cursor:pointer}
-.qo{display:block;width:100%;text-align:start;font:inherit;padding:10px 14px;margin:6px 0;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+.qo{display:block;width:100%;text-align:start;font:inherit;padding:10px 14px;margin:6px 0;border:2px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);cursor:pointer}
 .qo.ok{background:#1a9850;border-color:#1a9850;color:#fff}.qo.no{background:var(--accent);border-color:var(--accent);color:#fff}
 .qo.en,.t.en{direction:ltr;text-align:left}
-.fcc{display:block;width:100%;min-height:170px;padding:24px 16px;margin:10px 0;border:2px solid var(--accent);border-top-width:6px;border-radius:14px;background:#fff;color:var(--ink);font:inherit;text-align:center;cursor:pointer}
+.fcc{display:block;width:100%;min-height:170px;padding:24px 16px;margin:10px 0;border:2px solid var(--accent);border-top-width:6px;border-radius:14px;background:var(--surface);color:var(--ink);font:inherit;text-align:center;cursor:pointer}
 .fcc b{display:block;font-size:1.5rem;color:var(--accent)}
 .btn{display:inline-block;margin:8px 4px;padding:8px 18px;border:0;border-radius:999px;background:var(--accent);color:#fff;font:inherit;font-weight:700;cursor:pointer}
 textarea.nt{width:100%;min-height:110px;padding:10px 12px;font:inherit;color:var(--ink);border:2px solid var(--line);border-radius:10px;resize:vertical}
 textarea.nt:focus{border-color:var(--accent);outline:none}
 #md{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.5);display:none;align-items:flex-end;justify-content:center}
 #md.open{display:flex}
-.mp{background:#fff;width:100%;max-width:560px;max-height:88vh;max-height:88dvh;border-radius:18px 18px 0 0;display:flex;flex-direction:column;overflow:hidden;padding-bottom:env(safe-area-inset-bottom,0px)}
+.mp{background:var(--surface);width:100%;max-width:560px;max-height:88vh;max-height:88dvh;border-radius:18px 18px 0 0;display:flex;flex-direction:column;overflow:hidden;padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(min-width:600px){#md{align-items:center}.mp{border-radius:18px}}
 .mh{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:var(--accent);color:#fff;font-weight:700}
 .mh button{border:0;background:transparent;color:#fff;font-size:1.3rem;cursor:pointer;padding:4px 8px}
@@ -85,6 +85,62 @@ h2{font-size:1.35rem;margin:0 0 10px;padding-bottom:6px;border-bottom:3px solid 
 .go{flex:none;color:var(--tag-ink);background:var(--tag-bg);font-size:.85rem;font-weight:700;padding:5px 12px;border-radius:999px}
 .empty{padding:16px;border:1.5px dashed var(--accent);border-radius:10px;color:var(--muted)}
 .none{text-align:center;color:var(--muted);padding:40px 0}
+@keyframes br{0%,100%{transform:scale(.6)}50%{transform:scale(1)}}
+.brc{width:120px;height:120px;border-radius:50%;background:var(--accent);margin:16px auto;animation:br 10s ease-in-out infinite}
+.bdg{display:inline-block;margin:4px;padding:6px 12px;border-radius:999px;background:var(--chip);font-weight:700}
+.bdg.on{background:#1a9850;color:#fff}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:hidden}
+button,a,.chip,.btn,.qo,.fcc,.chk{touch-action:manipulation;-webkit-tap-highlight-color:rgba(215,25,28,.15)}
+.t,.m,.body,h2,.tip,.hero,.mc li,.sn{overflow-wrap:anywhere}
+@media(max-width:600px){
+main{padding:18px 12px 40px}
+h1{font-size:1.55rem}
+.search{padding:14px;font-size:16px}
+.hero{padding:14px 14px;font-size:1.02rem;margin-bottom:16px}
+.cd{font-size:.95rem;padding:8px 10px}
+.tools{gap:6px}
+.btn{margin:4px 0;padding:11px 14px;min-height:44px;border-radius:14px;line-height:1.4;white-space:normal;text-align:center}
+.tools .btn,.tools .chip{flex:1 1 calc(50% - 6px)}
+.chip{padding:10px 16px;min-height:40px}
+.sgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sc{padding:16px 12px}
+.sn{font-size:1.1rem}
+.sm{font-size:.85rem}
+h2{font-size:1.2rem}
+section{margin-top:20px}
+.item{flex-direction:column;gap:6px}
+.item .card{flex:none;width:100%}
+.card{flex-wrap:wrap;gap:8px 10px;padding:12px}
+.card .kind{order:1}
+.card .go{order:2;margin-inline-start:auto;padding:7px 14px;font-size:.9rem}
+.card .body{order:3;flex:1 1 100%}
+.t{font-size:1rem;line-height:1.6}
+.chk{width:100%;flex-direction:row;gap:8px;padding:10px;min-height:44px;font-size:.95rem}
+.chk .ci{font-size:1.3rem}
+.back{padding:10px 18px;min-height:44px}
+.wa{padding:10px 16px;min-height:44px}
+.qo{padding:13px 14px;min-height:48px}
+.fcc{min-height:150px;padding:20px 12px}
+.fcc b{font-size:1.3rem}
+.mp{max-height:92vh;max-height:92dvh}
+.mh button{padding:8px 14px;font-size:1.4rem}
+.mc{padding:12px 14px}
+.pomo{inset-inline-start:8px;padding:6px 10px;gap:6px;font-size:.78rem;bottom:calc(8px + env(safe-area-inset-bottom,0px))}
+.pomo b{font-size:.95rem;min-width:3em}
+.pomo button{width:36px;height:36px}
+.foot{margin-bottom:96px;font-size:1rem}
+#tt{bottom:calc(76px + env(safe-area-inset-bottom,0px));width:calc(100% - 24px)}
+}
+@media(max-width:360px){
+h1{font-size:1.4rem}
+.sgrid{gap:8px}
+.sc{padding:14px 10px}
+.tools .btn,.tools .chip{flex:1 1 100%}
+}
+html[data-t=dark]{--bg:#14161a;--surface:#1d2026;--ink:#ececec;--muted:#a3a8b0;--line:#33373f;--chip:#2a2e36;--accent:#ff5a5d;--chip-on:#ff5a5d;--tag-bg:#e03438;color-scheme:dark}
+@media(prefers-color-scheme:dark){html:not([data-t=light]){--bg:#14161a;--surface:#1d2026;--ink:#ececec;--muted:#a3a8b0;--line:#33373f;--chip:#2a2e36;--accent:#ff5a5d;--chip-on:#ff5a5d;--tag-bg:#e03438;color-scheme:dark}}
+.hero,.btn,.back,.kind,.go,.mh{color:#fff}.hero-btn{color:#d7191c}
 </style>
 </head>
 <body>
@@ -92,7 +148,7 @@ h2{font-size:1.35rem;margin:0 0 10px;padding-bottom:6px;border-bottom:3px solid 
 <main>
 <h1>دليل طالب تجارة إنجلش</h1>
 <p class="sub" id="sub"></p>
-<input id="q" class="search" type="search" placeholder="دوّر عن مادة أو قناة…" aria-label="بحث">
+<input id="q" class="search" type="search" placeholder="دوّر عن مادة أو مصطلح أو ملخص…" aria-label="بحث">
 <div id="view"></div>
 </main>
 <div class="pomo" id="pomo"><span id="pm"></span><b id="pt"></b><button type="button" id="pp" aria-label="تشغيل أو إيقاف المؤقت">▶</button><button type="button" id="pr" aria-label="إعادة المؤقت">↺</button></div>
@@ -116,11 +172,42 @@ var DATA=[
 {t:"ملخص علم السياسة: المحاضرات 10 إلى 12",c:"الأحزاب والعلاقات الدولية",n:"3 محاضرات",k:"ملخص",u:"sum:pol-10-12"}],q:[]},
 {s:"مكافحة الفساد",id:"anti-corruption",g:"نظري",v:[],e:[],q:[]}
 ];
+try{var T0=localStorage.getItem("theme");if(T0&&T0!=="auto")document.documentElement.setAttribute("data-t",T0)}catch(e){}
 var view=document.getElementById("view"),q=document.getElementById("q"),sub=document.getElementById("sub");
 var EXAM_DATE="2026-12-21T09:00:00";/* لكل مادة ميعاد امتحان مختلف: ضيف x:"2026-12-21T09:00:00" جوه المادة في DATA (لو مفيش، بتاخد الميعاد العام) */
 /* موعد الامتحان بالشكل 2026-12-21T09:00:00 ، سيبه فاضي لو مش محدد */
 var DONE={};try{DONE=JSON.parse(localStorage.getItem("done")||"{}")}catch(e){DONE={}}
-function saveDone(){try{localStorage.setItem("done",JSON.stringify(DONE))}catch(e){}}
+function saveDone(){touch();try{localStorage.setItem("done",JSON.stringify(DONE))}catch(e){}}
+function LG(k,d){try{return JSON.parse(localStorage.getItem(k)||d)}catch(e){return JSON.parse(d)}}
+function LS(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function dstr(n){return new Date(Date.now()+n*864e5).toLocaleDateString("en-CA")}
+function touch(){act();var s=LG("streak","{}"),t=dstr(0);if(s.d===t)return;s.n=(s.d===dstr(-1)?s.n:0)+1;s.d=t;s.b=Math.max(s.b||0,s.n);LS("streak",s)}
+function act(){var a=LG("act","{}"),t=dstr(0);a[t]=(a[t]||0)+1;LS("act",a)}
+function streak(){var s=LG("streak","{}");if(!s.n)return"";var ok=s.d===dstr(0)||s.d===dstr(-1);return ok?'<small class="cd">🔥 '+s.n+' يوم ورا بعض'+(s.d===dstr(0)?' ✅':' — ذاكر النهارده علشان السلسلة ماتقطعش!')+'</small>':'<small class="cd">🔥 ابدأ سلسلة جديدة النهارده، أفضل رقم ليك '+s.b+' يوم 💪</small>'}
+function resume(){var l="";try{l=localStorage.getItem("last")||""}catch(e){}var d=DATA.filter(function(x){return x.id===l})[0];return d?'<a class="back" href="#'+d.id+'">▶ كمّل من حيث وقفت: '+esc(d.s)+'</a>':""}
+function reviewTip(){var S=LG("srs","{}"),t=dstr(0),n=Object.keys(S).filter(function(k){return S[k].d<=t}).length,W=WG(),w=Object.keys(W).reduce(function(a,k){return a+W[k].length},0);n+=w;return n?'<div class="tip">🔁 عندك '+n+' حاجة للمراجعة النهارده<small>افتح كروت المصطلحات في أي مادة والمستحق بيظهر الأول.</small></div>':""}
+function msg(s,n){var p=s/n;return p===1?"درجة كاملة! إنت جاهز 🎉":p>=.7?"ممتاز، قريب جدًا من الكمال 💪":p>=.4?"كويس! غلطاتك هي اللي هتعلّمك، راجعها وجرّب تاني 🌱":"ولا يهمك، كل غلطة النهارده نقطة بتتصلح قبل الامتحان. راجع غلطاتك وكمّل 💚"}
+function badges(){var D=Object.keys(DONE).length,K=Object.keys(KG()).length,s=LG("streak","{}"),b=s.b||0,B=[["🌱 أول خطوة",D>=1],["📚 خلصت 10 حاجات",D>=10],["🧠 عرفت 25 مصطلح",K>=25],["🔥 3 أيام ورا بعض",b>=3],["🏆 أسبوع كامل",b>=7]];return'<h3>🏅 شاراتك</h3>'+B.map(function(x){return'<span class="bdg'+(x[1]?' on':'')+'">'+(x[1]?'':'🔒 ')+x[0]+'</span>'}).join("")}
+function setg(){var w="";try{w=localStorage.getItem("why")||""}catch(e){}return'<h3>💭 أنا بذاكر علشان…</h3><textarea class="nt" id="why" placeholder="اكتب جملة تفكّرك ليه بتذاكر">'+esc(w)+'</textarea><button type="button" class="btn" data-sv="why">حفظ</button><h3>🌙 المظهر</h3><button type="button" class="btn" data-th="dark">ليلي</button><button type="button" class="btn" data-th="light">نهاري</button><button type="button" class="btn" data-th="auto">تلقائي</button><h3>💾 تقدمي</h3><p class="m">انسخ الكود ده واحفظه، ولو غيّرت الموبايل الصقه تحت واضغط استيراد.</p><textarea class="nt" id="bk" dir="ltr"></textarea><button type="button" class="btn" data-bk="out">تصدير</button><button type="button" class="btn" data-bk="in">استيراد</button>'}
+var KEYS=["done","streak","known","srs","wrong","seen","act","last","why","ss","fav","tm"];
+function sos(){return'<div class="brc"></div><p style="text-align:center;font-weight:700">شهيق 4 ثواني… احبس… زفير 6 ثواني. كرر 5 مرات 🌬️</p>'+ul(["مفيش حد بيخلّص كل حاجة، المهم تخلّص الأهم.","اختار 3 حاجات بس النهارده: فيديو، مصطلحات، كويز.","ذاكر 25 دقيقة وارتاح 5 من غير موبايل.","نام كويس، النوم بيثبّت اللي حفظته.","كل زمايلك حاسين بنفس الإحساس، وإنت قدّها 💚"])}
+var FD={politics:[["الدولة vs الحكومة",["الدولة: دائمة، طبيعية، سلطاتها أصلية، هي الأصيل (principal).","الحكومة: مؤقتة، من صنع الإنسان، سلطاتها مفوضة، هي الوكيل (agent) وعقل الدولة."]],["علم السياسة vs السياسة",["علم السياسة: أكاديمي، دراسة وتحليل، فاعلوه الباحثون.","السياسة: عملية، ممارسة والوصول للسلطة، فاعلوها السياسيون."]],["Parliamentary vs Presidential vs Semi-presidential",["برلماني: رئيس الوزراء صاحب السلطة (UK)، الوزراء من البرلمان، فيه vote of confidence.","رئاسي: الرئيس رئيس دولة وحكومة (USA)، مدة ثابتة، فصل سلطات واضح.","شبه رئاسي: رئيس منتخب + رئيس وزراء مسؤول أمام البرلمان (France)، 3 هيئات."]],["Collective vs Individual responsibility",["Collective: الوزراء يدعموا قرار الحكومة علنًا أو يستقيلوا.","Individual: الوزير مسؤول عن سلوكه ووزارته."]],["Realism vs Liberalism",["Realism: طبيعة أنانية، الدول بس، Anarchy، الحرب حتمية، القوة والبقاء.","Liberalism: طبيعة خيّرة، فاعلون كتير، الحرب مش حتمية، التعاون والمؤسسات."]],["Political geography vs Geopolitics",["Political geography: الأبعاد المكانية للسياسة (حدود، تصويت).","Geopolitics: تأثير القوى الكبرى في العالم."]],["Sociology vs Political science",["الاجتماع أوسع: كل العلاقات، منظم وغير منظم، رسمي وغير رسمي.","السياسة: الجانب السياسي والمنظم والرسمي بس."]]]};
+FD.management=[["Efficiency vs Effectiveness",["Efficiency (الكفاءة): Doing things right، أقل موارد لنفس النتيجة.","Effectiveness (الفعالية): Doing the right things، تحقيق الأهداف."]],["Top vs Middle vs First-line",["Top: الإدارة العليا، قرارات استراتيجية وخطط طويلة المدى.","Middle: الوسطى، بتنفذ خطط العليا وتنسق بين المستويات.","First-line: الدنيا، إشراف مباشر على الموظفين والشغل اليومي."]],["Taylor vs Fayol vs Weber",["Taylor: الإدارة العلمية، رفع إنتاجية العامل.","Fayol: مبادئ الإدارة ووظائفها على مستوى المنظمة (14 مبدأ).","Weber: البيروقراطية، قواعد وهيكل هرمي وأدوار واضحة."]]];
+FD.accounting=[["Debit vs Credit",["Debit (مدين): الجانب الأيسر، بيزوّد الأصول والمصروفات.","Credit (دائن): الجانب الأيمن، بيزوّد الالتزامات وحقوق الملكية والإيرادات."]],["Accrual vs Cash basis",["Accrual: الإيراد يتسجل لما يتكسب والمصروف لما يحصل، حتى لو الكاش ماتحركش.","Cash basis: التسجيل لما الكاش يتقبض أو يتدفع بس."]],["Balance Sheet vs Income Statement",["Balance Sheet: المركز المالي في تاريخ معين (أصول، التزامات، حقوق ملكية).","Income Statement: الأداء خلال فترة (إيرادات − مصروفات = صافي الربح)."]]];
+FD.economics=[["Micro vs Macro",["Micro: المستهلك والشركة والسوق الواحد.","Macro: الاقتصاد ككل (GDP, Inflation, Unemployment)."]],["Change in demand vs Change in quantity demanded",["تغير الدخل أو الأذواق: انتقال المنحنى كله (change in demand).","تغير السعر بس: حركة على نفس المنحنى (change in quantity demanded)."]],["Shortage vs Surplus",["Shortage: الكمية المطلوبة أكبر من المعروضة، السعر أقل من التوازن.","Surplus: الكمية المعروضة أكبر من المطلوبة، السعر أعلى من التوازن."]],["Price Ceiling vs Price Floor",["Ceiling: حد أقصى للسعر، وتحت التوازن بيسبب shortage.","Floor: حد أدنى للسعر، وفوق التوازن بيسبب surplus."]]];
+FD.law=[["Void vs Voidable contract",["Void (باطل): ناقص ركن أساسي، مالوش أثر قانوني من الأساس.","Voidable (قابل للإبطال): صحيح لحد ما يتبطل، بسبب عيب زي الإكراه أو الغلط."]],["Sole vs Partnership vs Joint-stock",["Sole: مالك واحد ومسؤوليته غير محدودة.","Partnership: شخصين أو أكتر، شركة أشخاص.","Joint-stock: رأس المال أسهم، والمساهم مسؤول بقدر أسهمه."]],["Consent vs Capacity",["Consent (التراضي): توافق الإيجاب والقبول.","Capacity (الأهلية): قدرة الشخص قانونًا على التعاقد."]]];
+FD.math=[["Derivative vs Integral",["Derivative: معدل التغير وميل المماس.","Integral: عكس التفاضل، والمساحة تحت المنحنى."]],["Domain vs Range",["Domain: كل قيم x المسموحة.","Range: كل قيم y الناتجة."]]];
+FD["anti-corruption"]=[["Bribery vs Nepotism vs Conflict of interest",["Bribery: قيمة مقابل عمل رسمي.","Nepotism: محاباة الأقارب والأصحاب في الوظايف.","Conflict of interest: مصلحة شخصية ممكن تأثر على الواجب الرسمي."]],["Transparency vs Accountability",["Transparency: الانفتاح وإتاحة المعلومات.","Accountability: المسؤولية عن القرارات وتحمل نتيجتها."]]];
+var ES={politics:[["قارن بين النظام البرلماني والرئاسي","<b>البرلماني:</b> الحكومة من أغلبية البرلمان ومسؤولة أمامه (vote of confidence)، رئيس الدولة شرفي ورئيس الوزراء هو السلطة الفعلية (UK). <b>الرئاسي:</b> الرئيس منتخب مباشرة وهو رئيس الدولة والحكومة، مدة ثابتة وفصل واضح بين السلطات وله Veto (USA)."],["اشرح الفرق بين الدولة والحكومة","الدولة دائمة وطبيعية وسلطاتها أصلية (principal)، والحكومة مؤقتة من صنع الإنسان وسلطاتها مفوضة (agent). أركان الدولة: شعب، إقليم، حكومة، سيادة."],["ما هي Cohabitation؟","حالة في النظام شبه الرئاسي لما الرئيس ورئيس الوزراء يكونوا من حزبين مختلفين، ومثالها فرنسا 1986 (Mitterrand و Chirac)."],["قارن بين الواقعية والليبرالية","<b>الواقعية:</b> الدول هي الفاعل الأهم، الطبيعة البشرية أنانية، الفوضى (Anarchy) والقوة والبقاء، والحرب حتمية. <b>الليبرالية:</b> الطبيعة خيّرة، فاعلون كتير زي المنظمات الدولية، الحرب مش حتمية، والتعاون ممكن."]],management:[["وضّح وظائف الإدارة الأربع","Planning (تحديد الأهداف وطريقة تحقيقها)، Organizing (تنظيم الموارد والمهام)، Leading (تحفيز وتوجيه الناس)، Controlling (مقارنة الأداء الفعلي بالخطة وتصحيح الانحراف)."],["قارن بين Taylor و Fayol و Weber","Taylor: إدارة علمية لرفع إنتاجية العامل. Fayol: مبادئ الإدارة ووظائفها على مستوى المنظمة. Weber: البيروقراطية، قواعد وهيكل هرمي وأدوار واضحة."]],economics:[["اشرح قانون الطلب وأسباب انتقال المنحنى","قانون الطلب: لما السعر يزيد الكمية المطلوبة تقل مع ثبات باقي العوامل، فالمنحنى هابط. تغير السعر = حركة على المنحنى، أما الدخل والأذواق وعدد السكان وأسعار السلع الأخرى فبتنقل المنحنى كله."]],law:[["اذكر أركان العقد","التراضي (Consent: إيجاب وقبول متطابقين)، المحل (Object)، والسبب (Cause)، ولازم الأهلية (Capacity). غياب ركن = عقد باطل (Void) مالوش أثر قانوني."]],accounting:[["اشرح المعادلة المحاسبية والدورة المحاسبية","Assets = Liabilities + Owner's Equity. الخطوات: تحليل العمليات ← قيود اليومية (Journal) ← الأستاذ (Ledger) ← ميزان المراجعة (Trial Balance) ← القوائم المالية."]],"anti-corruption":[["عرّف الفساد واذكر أشكاله ووسائل الوقاية","الفساد: إساءة استخدام السلطة المؤتمن عليها لمصلحة شخصية. أشكاله: رشوة، محسوبية، تعارض مصالح. الوقاية: شفافية ومساءلة ورقابة، والاتفاقية الدولية UNCAC."]]};
+function essay(d){return(ES[d.id]||[]).map(function(x){return'<details style="margin:10px 0"><summary style="font-weight:700;cursor:pointer">'+x[0]+'</summary><p>'+x[1]+'</p></details>'}).join("")}
+function expl(x){var c=x.o[x.a],h=(x.q+" "+c).toLowerCase(),r=(TM[x.sid]||[]).filter(function(t){return h.indexOf(t[0].toLowerCase())>-1}).slice(0,2);return'✅ الإجابة الصحيحة: <span dir="ltr">'+esc(c)+'</span>'+r.map(function(t){return'<small>💡 '+esc(t[0])+' = '+esc(t[1])+' — <span dir="ltr">'+esc(t[2])+'</span></small>'}).join("")}
+function weak(){var s=LG("ss","{}"),b=null,r=2;Object.keys(s).forEach(function(k){if(s[k][1]>=3&&s[k][0]/s[k][1]<r){r=s[k][0]/s[k][1];b=k}});var d=DATA.filter(function(x){return x.id===b})[0];return d&&r<1?'<div class="tip">🎯 مادتك الأضعف: <a class="hl" style="text-decoration:underline" href="#'+d.id+'">'+esc(d.s)+'</a> ('+Math.round(r*100)+'% صح)<small>ركّز عليها النهارده: كروت المصطلحات ثم الكويز.</small></div>':""}
+function FV(){return LG("fav","{}")}
+function sbtn(k){return'<button type="button" class="chip" style="padding:3px 10px" data-fv="'+esc(k)+'" aria-label="حفظ">'+(FV()[k]?"⭐":"☆")+'</button>'}
+function favs(){var F=FV(),v=[];DATA.forEach(function(d){d.v.concat(d.e,d.q).forEach(function(i){if(F[i.u])v.push(Object.assign({},i,{c:d.s}))})});var w=Object.keys(F).filter(function(k){return k.indexOf("t:")===0});return(v.length?'<h3>🎬 شاهد لاحقًا</h3><div class="grid">'+v.map(card).join("")+'</div>':"")+(w.length?'<h3>🧠 مصطلحات صعبة</h3>'+w.map(function(k){var en=k.slice(2);return row(en,DICT[en.toLowerCase()]||"","")}).join(""):"")||'<p class="m">اضغط ☆ جنب أي فيديو أو مصطلح علشان يتحفظ هنا.</p>'}
+function tmv(){var l=LG("tm","{}"),w=0,i;for(i=0;i<7;i++)w+=l[dstr(-i)]||0;return'<p class="m">⏱️ مذاكرة بالمؤقت: '+Math.round((l[dstr(0)]||0)/60)+' دقيقة النهارده، '+Math.round(w/60)+' دقيقة آخر 7 أيام</p>'}
+function diff(d){var a=FD[d.id];return a?a.map(function(x){return'<h3>⚖️ '+x[0]+'</h3>'+ul(x[1])}).join(""):""}
+function night(d){return'<div class="tip">راجع من فوق لتحت، ومعاك 10 دقايق بس ⏱️</div>'+start(d)+'<h3>📖 أهم المصطلحات</h3>'+gl(d)+diff(d)}
 function stat(d){var a=d.v.concat(d.e,d.q);return{n:a.length,d:a.filter(function(i){return DONE[i.u]}).length}}
 function cdText(){var ms=new Date(EXAM_DATE)-new Date();if(ms<=0)return"الامتحان بدأ، بالتوفيق 🍀";var d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);return"⏳ باقي "+d+" يوم و "+h+" ساعة و "+m+" دقيقة على الامتحان"}
 function countdown(){return EXAM_DATE?'<small class="cd" id="cd">'+cdText()+'</small>':""}
@@ -129,13 +216,15 @@ function share(msg){return '<a class="wa" target="_blank" rel="noopener noreferr
 var QUOTES=["النهارده تعب، وبكرة فرحة النجاح 🎓","إنت أقوى من أي امتحان، ابدأ بس 💪","كل فيديو بتخلصه خطوة أقرب للنجاح ✅","ماتستناش الحماس، ابدأ والحماس هيجي","التعب بيعدي والنجاح بيفضل","اللي بيذاكر دلوقتي هيرتاح يوم النتيجة","خطوة النهارده أحسن من ألف نية بكرة","ثق في نفسك، إنت قدّها 🔥","ذاكر شوية كل يوم، والنتيجة هتبهرك"];
 var qi=Math.floor(Math.random()*QUOTES.length);
 function pick(){return QUOTES[qi]}
-function hero(){return '<div class="hero"><span id="hq">'+pick()+'</span>'+countdown()+'</div>'}
+function why(){var w="";try{w=localStorage.getItem("why")||""}catch(e){}return w?'<span style="display:block;margin-bottom:8px">💭 أنا بذاكر علشان: '+esc(w)+'</span>':""}
+function hero(){return '<div class="hero">'+why()+'<span id="hq">'+pick()+'</span>'+countdown()+streak()+'</div>'+resume()+reviewTip()+weak()}
 setInterval(function(){var h=document.getElementById("hq");if(!h)return;qi=(qi+1)%QUOTES.length;h.textContent=QUOTES[qi]},5000);
 function tip(d){
 var t=stat(d);
 return '<div class="tip">'+(t.n?'قدامك '+t.n+' حاجة تذاكر منها في '+esc(d.s)+'، ابدأ بأول واحدة وإنت هتخلصهم 💪':'لسه بنجهز '+esc(d.s)+'، وفي الوقت ده ذاكر من أي مادة تانية وارجع تاني قريب 🙂')+(t.n?'<div class="pbar"><span style="width:'+Math.round(t.d/t.n*100)+'%"></span></div><small>خلصت '+t.d+' من '+t.n+(t.d===t.n?' 🎉 برافو عليك!':'')+'</small>':'')+(dl(d)>=0?'<small>⏳ باقي '+dl(d)+' يوم على امتحان '+esc(d.s)+'</small>':"")+'<small>نصيحة: ذاكر 25 دقيقة وارتاح 5 دقايق، وكرر ⏱️</small></div>'}
 function esc(x){return String(x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function card(i){
+function card(i){var r=card0(i);return r.replace(/<\/div>$/,sbtn(i.u)+"</div>")}
+function card0(i){
 var meta=[i.c,i.n].filter(Boolean).join(" • "),on=!!DONE[i.u];
 return '<div class="item'+(on?' done':'')+'"><a class="card" '+(i.u.indexOf("sum:")===0?'href="#" data-sum="'+esc(i.u)+'"':'href="'+esc(i.u)+'" target="_blank" rel="noopener noreferrer"')+'><span class="kind">'+esc(i.k)+'</span><span class="body"><p class="t">'+esc(i.t)+'</p>'+(meta?'<p class="m">'+esc(meta)+'</p>':'')+'</span><span class="go">'+(i.k==="ملف"?"افتح الملف":i.k==="ملخص"?"افتح الملخص":"ابدأ المذاكرة ▶")+'</span></a><button type="button" class="chk" data-u="'+esc(i.u)+'" aria-pressed="'+on+'" aria-label="علّم إنك خلصته" title="خلصته">'+(on?'<span class="ci">✓</span><span>خلصت</span>':'<span class="ci">☐</span><span>خلصته</span>')+'</button></div>'}
 function blocks(d,term){
@@ -143,12 +232,13 @@ var B=[["فيديوهات الشرح",d.v,"لسه مفيش فيديوهات هن
 B.forEach(function(bl){
 var its=bl[1].filter(function(i){return !term||d.s.toLowerCase().indexOf(term)>-1||(i.t+" "+(i.c||"")).toLowerCase().indexOf(term)>-1});
 if(!its.length)return;
-out+='<h3>'+esc(bl[0])+'</h3><div class="grid">'+(its.length?its.map(card).join(""):'<div class="empty">'+esc(bl[2])+'</div>')+'</div>'});
+out+='<h3>'+esc(bl[0])+'</h3><div class="grid">'+(its.length?its.map(function(i,n){return card(bl[1]===d.v&&d.v.length>1?Object.assign({},i,{k:(n+1)+"️⃣ "+i.k}):i)}).join(""):'<div class="empty">'+esc(bl[2])+'</div>')+'</div>'});
 return out||(term?"":'<div class="empty">لسه المحتوى هيتضاف قريب 💪</div>')}
 function subjectCard(d){
 var f=d.e.length+d.q.length,t=stat(d);
 return '<a class="sc" href="#'+d.id+'"><span class="sn">'+esc(d.s)+'</span><span class="sm">'+d.v.length+' فيديو • '+f+' ملف</span>'+(dl(d)>=0?'<span class="sm">⏳ '+dl(d)+' يوم للامتحان</span>':"")+(t.n?'<span class="pbar"><span style="width:'+Math.round(t.d/t.n*100)+'%"></span></span><span class="sm">خلصت '+t.d+' من '+t.n+'</span>':'')+'</a>'}
-function overall(){var n=0,d=0;DATA.forEach(function(x){var t=stat(x);n+=t.n;d+=t.d});var p=n?Math.round(d/n*100):0;return '<div class="tip">إجمالي تقدمك: '+p+'% '+(p===100?'🎉':'📈')+'<div class="pbar"><span style="width:'+p+'%"></span></div><small>خلصت '+d+' من '+n+' حاجة في كل المواد</small></div>'}
+function week(){var a=LG("act","{}"),d=[],m=1,i;for(i=6;i>=0;i--){var k=dstr(-i),v=a[k]||0;m=Math.max(m,v);d.push([k.slice(5),v])}var tw=d.slice(4).reduce(function(s,x){return s+x[1]},0),pw=d.slice(0,3).reduce(function(s,x){return s+x[1]},0);return'<h3>📊 نشاطك آخر 7 أيام</h3><div style="display:flex;gap:6px;align-items:flex-end;height:90px">'+d.map(function(x){return'<div style="flex:1;text-align:center;font-size:.7rem"><div style="background:var(--accent);border-radius:6px 6px 0 0;height:'+Math.round(x[1]/m*70)+'px;min-height:3px"></div>'+x[0]+'</div>'}).join("")+'</div><p class="m">'+(tw>=pw?"إنت أنشط من أول الأسبوع 👏":"ولا يهمك، ابدأ بحاجة صغيرة النهارده وارجع لمستواك 💚")+'</p>'}
+function overall(){var n=0,d=0;DATA.forEach(function(x){var t=stat(x);n+=t.n;d+=t.d});var p=n?Math.round(d/n*100):0;return '<div class="tip">إجمالي تقدمك: '+p+'% '+(p===100?'🎉':'📈')+'<div class="pbar"><span style="width:'+p+'%"></span></div><small>خلصت '+d+' من '+n+' حاجة في كل المواد</small></div>'+week()+tmv()+badges()}
 var QS=null,FC=null;
 function ul(a){return'<ul style="margin:0;padding-inline-start:20px">'+a.map(function(x){return'<li style="margin:6px 0">'+x+'</li>'}).join("")+'</ul>'}
 function sec(h,a){return'<h3>'+h+'</h3>'+ul(a)}
@@ -261,6 +351,56 @@ politics:[
 ["The main international treaty against corruption is:","the UN Convention against Corruption (UNCAC)","the Kyoto Protocol","the Geneva Convention","the Paris Agreement"],
 ["Accountability means:","being answerable for one's actions and decisions","avoiding responsibility","hiding records","blaming others"],
 ["Which of these helps prevent corruption?","transparency and strong oversight","secrecy and weak laws","unclear procedures","unchecked concentrated power"]]};
+QZ.politics=QZ.politics.concat([
+["Political science is sometimes called:","Politology","Sociology","Geopolitics","Statecraft"],
+["Success of governance is measured by all of the following EXCEPT:","military size","stability","justice","public health"],
+["Who defined politics as «who gets what, when and how»?","Lasswell","Easton","Dahl","Held"],
+["Who defined political acts as those that authoritatively allocate values?","Easton","Lasswell","Held","Machiavelli"],
+["Dahl defined politics as a persistent pattern of human relationships involving:","power, rule or authority","trade and taxes","war only","voting only"],
+["Who is ranked beside Aristotle as a founder of political science and the root of the realists?","Machiavelli","Plato","Aquinas","Montesquieu"],
+["The first scholarly journal of the field, launched in 1886, was:","Political Science Quarterly","American Political Science Review","Foreign Affairs","Journal of Politics"],
+["The American Political Science Association (APSA) was founded in:","1903","1876","1950","2000"],
+["Behaviouralism shifted the focus from institutions to:","the day-to-day behaviour of individuals","written constitutions","ancient philosophy","military strategy"],
+["Who pushed game theory and formal modelling to study Congress and voting?","William Riker","Francis Lieber","John Burgess","Max Weber"],
+["The three main sub-disciplines of political science are:","comparative politics, international relations and political theory","public policy, public administration and economics","law, history and sociology","local, state and national politics"],
+["The oldest field of political science, rooted in Plato and Aristotle, is:","political theory","public policy","domestic politics","political methodology"],
+["Dahl says political science is a science when theories are tested through:","observation, classification and measurement","practice under a skilled person","memorizing laws","personal opinion"],
+["Compared with political science, sociology studies:","both formal and informal relations","only formal relations based on laws","only the state","only the political aspect"],
+["«History is past politics and politics is present history» was said by:","Freeman","Seeley","Smith","Marx"],
+["Geography is best described as:","a conditioning factor, not fate","an absolute fate","irrelevant to politics","only about climate"],
+["Geopolitics examines:","how great powers influence other parts of the world","voting patterns inside a state","local boundaries only","the history of one city"],
+["Max Weber's three elements of the state are:","territoriality, violence and legitimacy","population, territory and government","purpose, methods and sovereignty","power, wealth and law"],
+["The four agreed elements of the state are:","population, territory, government and sovereignty","territoriality, violence, legitimacy and law","army, police, courts and prisons","land, labor, capital and entrepreneurship"],
+["External sovereignty means:","independence from other states","monopoly of authority inside borders","the power to tax","the right to vote"],
+["Compared with the state, the government is:","temporary","permanent","the principal","obligatory for all people"],
+["The government is often described as the ___ of the state:","brain","body","land","people"],
+["A federated state is:","part of a federation that transferred some sovereign powers","a state ruled by another state","a state with no government","a state with a single party"],
+["In a parliamentary system, the real executive power belongs to:","the prime minister","the head of state","the courts","the voters directly"],
+["When the executive needs parliament's support, shown by a vote of confidence, it is called:","responsible government","cohabitation","gridlock","federalism"],
+["Collective ministerial responsibility means ministers must:","publicly support cabinet decisions or resign","answer only for their own department","never disagree privately","be elected directly"],
+["Coalition governments usually result from:","proportional representation","first past the post","a one-party state","a presidential veto"],
+["The presidential system originated in the US and the Constitution of:","1787","1876","1903","1986"],
+["In a presidential system, the president is:","both head of state and head of government","only a ceremonial head of state","chosen by parliament","removable by a vote of confidence"],
+["Political gridlock happens when:","the president and the legislative majority belong to different parties","the president has a veto","the PM loses a confidence vote","there is a coalition"],
+["A directly elected president plus a prime minister answerable to parliament is:","a semi-presidential system","a parliamentary system","a presidential system","a one-party system"],
+["Cohabitation means the president and prime minister:","come from different parties","come from the same party","are the same person","are both appointed by a king"],
+["The 1986 example of cohabitation in France involved:","Mitterrand and Chirac","Dahl and Easton","Weber and Laski","Hobbes and Locke"],
+["The primary function of political parties is:","recruiting qualified candidates","writing the constitution","judging disputes","collecting taxes"],
+["In a two-party system, the winner needs:","the most votes (plurality)","100% of the votes","the support of all small parties","no votes"],
+["Realism assumes that the international system is:","anarchic","governed by a world government","based on cooperation only","free of conflict"],
+["Which is NOT a realist assumption?","Human nature is basically good","The state is the key actor","The state is a unitary rational actor","The system is anarchic"],
+["Liberals believe war is:","not inevitable and can be reduced by stronger institutions","inevitable because of anarchy","the only way to gain power","caused by human nature alone"],
+["The three levels of analysis in international relations are:","international system, state and individual","local, regional and global","military, economic and cultural","legislative, executive and judicial"],
+["IGOs are organizations whose members are:","national governments","private companies","individual citizens","political parties"],
+["Which is an example of an NGO?","Greenpeace","World Bank","IMF","UN"]]);
+function AQ(k,a){QZ[k]=(QZ[k]||[]).concat(a)}
+AQ("accounting",[["Which account is increased by a debit?","Equipment","Service Revenue","Accounts Payable","Owner's Capital"],["Assets are $50,000 and liabilities are $20,000. Owner's equity is:","$30,000","$70,000","$20,000","$50,000"],["Under the cash basis, expenses are recorded when:","cash is paid","they are incurred","they are budgeted","they are audited"],["Which of these is a current asset?","Cash","Land","Building","Equipment"],["Accounts Payable represents money the business:","owes to suppliers","is owed by customers","has earned","has paid in advance"]]);
+AQ("economics",[["A price ceiling set below equilibrium causes a:","shortage","surplus","higher price","equilibrium"],["Macroeconomics studies:","the economy as a whole","a single firm","one consumer","one market only"],["A market with many sellers and identical products is:","perfect competition","monopoly","oligopoly","monopsony"],["Unemployment means people who:","are able and willing to work but cannot find a job","do not want to work","are retired","are students"],["Inflation means:","a sustained rise in the general price level","a fall in prices","a rise in one product's price","higher unemployment"]]);
+AQ("math",[["The derivative of x² is:","2x","x","x²","2"],["The derivative of a constant is:","0","1","the constant","x"],["∫ 2x dx =","x² + C","2x² + C","x + C","2 + C"],["The slope of y = 3x + 5 is:","3","5","8","0"],["The solutions of x² − 9 = 0 are:","x = 3 or x = −3","x = 9 only","x = 3 only","x = 0"]]);
+AQ("management",[["Planning is:","setting goals and deciding how to achieve them","directing employees","comparing results with standards","arranging resources"],["Span of control refers to:","the number of subordinates a manager directly supervises","the manager's salary","the company's size","the length of the plan"],["Who is known as the father of scientific management?","Frederick Taylor","Henri Fayol","Max Weber","Elton Mayo"],["Which level makes strategic decisions?","Top management","First-line management","Middle management","Operatives"],["Weber is associated with:","bureaucracy","scientific management","human relations","the 14 principles"]]);
+AQ("law",[["A joint-stock company's capital is divided into:","shares","partners' names","debts","contracts"],["The owner of a sole proprietorship has:","unlimited liability","limited liability","no liability","liability only for taxes"],["A cheque is a written order to a bank to pay:","on demand","after one year","only in cash","only to the drawer"],["The three elements of a contract are consent, object and:","cause","witness","writing","price"],["A void contract:","produces no legal effect from the start","is valid until cancelled","is always written","needs a court order to exist"]]);
+AQ("politics",[["The state differs from the government in that the state is:","permanent while the government is temporary","temporary while the government is permanent","only the ruling party","only the parliament"],["Cohabitation occurs in which system?","Semi-presidential","Presidential","Parliamentary","Monarchy"],["In a presidential system the president is:","both head of state and head of government","only a ceremonial head","chosen by the parliament","the prime minister's deputy"],["Realism assumes that the international system is:","anarchic","governed by a world government","based on trust","controlled by NGOs"],["The power of a president to reject a bill is the:","veto","vote of confidence","cohabitation","amendment"]]);
+AQ("anti-corruption",[["Corruption is best defined as:","abuse of entrusted power for private gain","any illegal act","only bribery","a tax on business"],["Hiring a relative regardless of merit is:","nepotism","transparency","whistleblowing","oversight"],["Reporting wrongdoing inside an organization is:","whistleblowing","nepotism","bribery","lobbying"],["UNCAC is:","the UN convention against corruption","a trade agreement","a stock market index","a tax law"],["Transparency means:","openness in decisions and access to information","secrecy of decisions","punishing employees","reducing taxes"]]);
 function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
 function pickQ(id){var B=QZ[id],S={};try{S=JSON.parse(localStorage.getItem("seen")||"{}")}catch(e){S={}}
 var all=B.map(function(_,i){return i}),u=all.filter(function(i){return(S[id]||[]).indexOf(i)<0});
@@ -277,7 +417,7 @@ politics:[["Sovereignty","السيادة","Supreme authority within a territory.
 "anti-corruption":[["Corruption","الفساد","Abuse of entrusted power for private gain."],["Bribery","الرشوة","Offering or accepting value to influence an official act."],["Conflict of Interest","تعارض المصالح","When personal interests may affect official duties."],["Transparency","الشفافية","Openness in decisions and access to information."],["Accountability","المساءلة","Being answerable for actions and decisions."],["Nepotism","المحسوبية","Favoring relatives or friends in jobs."]]};
 function mk(id,ix){return ix.map(function(i){var b=QZ[id][i],o=sh(b.slice(1));return{q:b[0],o:o,a:o.indexOf(b[1]),sid:id,i:i}})}
 function WG(){try{return JSON.parse(localStorage.getItem("wrong")||"{}")}catch(e){return{}}}
-function setW(id,i,bad){var w=WG(),a=w[id]||[],k=a.indexOf(i);if(bad&&k<0)a.push(i);if(!bad&&k>-1)a.splice(k,1);w[id]=a;try{localStorage.setItem("wrong",JSON.stringify(w))}catch(e){}}
+function setW(id,i,bad){touch();var ss=LG("ss","{}");ss[id]=ss[id]||[0,0];ss[id][1]++;if(!bad)ss[id][0]++;LS("ss",ss);var w=WG(),a=w[id]||[],k=a.indexOf(i);if(bad&&k<0)a.push(i);if(!bad&&k>-1)a.splice(k,1);w[id]=a;try{localStorage.setItem("wrong",JSON.stringify(w))}catch(e){}}
 function wn(id){return(WG()[id]||[]).length}
 function qrbtn(id){return wn(id)?'<button type="button" class="btn" data-qr="'+id+'">🔁 راجع غلطاتك ('+wn(id)+')</button>':""}
 function mkExam(){var out=[];Object.keys(QZ).forEach(function(id){var n=DATA.filter(function(x){return x.id===id})[0].s;mk(id,sh(QZ[id].map(function(_,i){return i})).slice(0,3)).forEach(function(q){q.sn=n;out.push(q)})});return sh(out).slice(0,20)}
@@ -290,6 +430,7 @@ law:[["Obligation","الالتزام","A legal duty to do or not do something."]
 politics:[["State","الدولة","A political community with population, territory, government, and sovereignty."],["Government","الحكومة","The institutions that run the state."],["Republic","الجمهورية","A state headed by an elected president, not a monarch."],["Political Party","حزب سياسي","An organization that seeks to win power through elections."]],
 "anti-corruption":[["Whistleblower","المُبلّغ عن الفساد","A person who reports wrongdoing."],["Integrity","النزاهة","Being honest and following strong moral principles."],["Oversight","الرقابة","Monitoring to make sure rules are followed."],["UNCAC","اتفاقية الأمم المتحدة لمكافحة الفساد","The main international treaty against corruption."]]};
 Object.keys(XT).forEach(function(k){TM[k]=TM[k].concat(XT[k])});
+TM.politics=TM.politics.concat([["Politology","البوليتولوجيا","Another name for political science."],["Polis","البوليس (دولة-المدينة)","The ancient Greek city-state."],["Highest Good","الخير الأسمى","Aristotle's final aim of political science."],["Realists","الواقعيون","Thinkers who see power as the core of politics (from Machiavelli)."],["Positivism","الوضعية","1920s movement that used empirical and statistical methods."],["Behaviouralism","السلوكية","1950s approach that studies the behaviour of individuals using statistics."],["Post-behavioural Revolution","ثورة ما بعد السلوكية","Late 1960s call to make political science relevant to society."],["Perestroika Movement","حركة البيريسترويكا","2000 movement against too much mathematics; it asked for many methods."],["Game Theory","نظرية الألعاب","Formal modelling borrowed from economics, pushed by Riker."],["Comparative Politics","السياسة المقارنة","Compares politics inside different countries."],["Political Theory","النظرية السياسية","The oldest field; it studies justice, equity and ideology."],["Public Administration","الإدارة العامة","The role of bureaucracy; it prepares people for the civil service."],["Interdependent","مترابطة (متبادلة الاعتماد)","Social sciences depend on each other."],["Political Geography","الجغرافيا السياسية","Studies the spatial dimensions of politics, such as borders and voting patterns."],["Geopolitics","الجيوبوليتيك","How great powers influence other parts of the world."],["Welfare State","دولة الرفاهية","A state that cares for the economic and social wellbeing of its people."],["Territoriality","الإقليمية","Recognized borders; one of Weber's three elements."],["Internal Sovereignty","السيادة الداخلية","The state's monopoly of authority inside its boundaries."],["External Sovereignty","السيادة الخارجية","The state's independence from other states."],["Hegemony","الهيمنة","A state whose ultimate sovereignty lies in another state."],["Federated State","دولة فيدرالية","Part of a federation that gave some sovereign powers to the federal government."],["Vote of Confidence","التصويت بالثقة","A parliament vote that shows whether it still supports the government."],["Responsible Government","الحكومة المسؤولة","The executive needs the support of parliament."],["Collective Responsibility","المسؤولية الجماعية","All ministers support cabinet decisions in public or resign."],["Individual Responsibility","المسؤولية الفردية","A minister is responsible for his own conduct and department."],["Proportional Representation","التمثيل النسبي","Seats are given by each party's share of votes; it often leads to coalitions."],["First Past the Post","الفائز الأول","The candidate with the most votes wins; it often gives one-party governments."],["Coalition","الائتلاف","A government formed by several parties when no party has a majority."],["Veto","حق الاعتراض (الفيتو)","The executive's power to reject a law passed by the legislature."],["Supermajority","الأغلبية العظمى","A very large majority that can override a veto."],["Electoral College","المجمع الانتخابي","The way the US president is elected, instead of a direct vote."],["Gridlock","الجمود السياسي","Mutual blocking when the president and the legislative majority are from different parties."],["Unipersonal","أحادي الشخص","The president is both head of state and head of government."],["Semi-Presidential System","النظام شبه الرئاسي","A directly elected president shares power with a prime minister answerable to parliament."],["Cohabitation","التعايش","The president and prime minister are from different parties (France, 1986)."],["Checks and Balances","الضوابط والتوازنات","Branches of government limit each other's power."],["Plurality","الأغلبية النسبية","Winning with the most votes, not necessarily more than half."],["Catch-all Party","حزب شامل","A broad and inclusive party that tries to attract all groups."],["Dominant-Party System","نظام الحزب المهيمن","Other parties are allowed but have no real chance to win."],["Anarchy","الفوضى الدولية","No world government above states."],["Realism","الواقعية","The school that sees power and survival as the center of international politics."],["Liberalism","الليبرالية","The school that stresses ideas, cooperation and institutions."],["IGO","منظمة حكومية دولية","An organization whose members are national governments, such as the UN."],["NGO","منظمة غير حكومية","A non-governmental organization, such as Greenpeace."],["MNC","شركة متعددة الجنسيات","A company that works across borders and may be richer than small states."]]);
 var SH={
 accounting:["المحاسبة بتسجّل وتلخّص معاملات الشركة في قوائم مالية.","المعادلة الأساسية: Assets = Liabilities + Owner's Equity (الأصول = الالتزامات + حقوق الملكية).","كل عملية ليها طرفين: Debit (مدين) و Credit (دائن)، ومجموعهم لازم يتساوى.","الخطوات: Journal (اليومية) ← Ledger (الأستاذ) ← Trial Balance (ميزان المراجعة) ← Financial Statements (القوائم المالية).","Net Income = Revenues − Expenses (صافي الربح = الإيرادات − المصروفات)."],
 economics:["الاقتصاد بيدرس إزاي نختار لأن الموارد محدودة والرغبات مالهاش حدود (Scarcity).","Demand (الطلب): السعر يزيد، الكمية المطلوبة تقل. Supply (العرض): السعر يزيد، الكمية المعروضة تزيد.","Equilibrium (التوازن): النقطة اللي العرض والطلب بيتقابلوا فيها.","Microeconomics (جزئي) بيدرس المستهلك والشركة، وMacroeconomics (كلي) بيدرس الاقتصاد كله (GDP, Inflation, Unemployment).","Opportunity Cost = قيمة أحسن بديل ضحّيت بيه."],
@@ -299,9 +440,9 @@ law:["Contract (العقد) = اتفاق إرادتين لإنشاء التزا�
 politics:["علم السياسة بيدرس السلطة والحكم والسلوك السياسي.","أركان الدولة: Population (شعب)، Territory (إقليم)، Government (حكومة)، Sovereignty (سيادة).","السلطات التلات: Legislative (تشريعية)، Executive (تنفيذية)، Judicial (قضائية)، ومونتسكيو أشهر من نادى بالفصل بينها.","من أشكال الحكم: Monarchy (ملكي) و Republic (جمهوري).","Social Contract (العقد الاجتماعي): من أشهر مفكريه هوبز ولوك وروسو."],
 "anti-corruption":["Corruption (الفساد) = إساءة استخدام السلطة المؤتمن عليها لمصلحة شخصية.","من أشكاله: Bribery (رشوة) و Nepotism (محسوبية) و Conflict of Interest (تعارض مصالح).","الوقاية: Transparency (شفافية) و Accountability (مساءلة) ورقابة قوية.","الاتفاقية الدولية الأساسية: UNCAC.","الفساد بيضر الاقتصاد والثقة في المؤسسات."]};
 function tb(k,l,id){return'<button type="button" class="btn" data-m="'+k+'" data-id="'+id+'">'+l+'</button>'}
-function tools(){return'<div class="tools">'+tb("prog","📈 تقدمي","")+tb("resc","🚑 خطة الإنقاذ","")+tb("plan","📅 خطة النهارده","")+tb("exam","🏁 امتحان شامل","")+tb("words","🔤 كلمات الامتحان","")+'</div>'}
+function tools(){return'<div class="tools">'+tb("prog","📈 تقدمي","")+tb("resc","🚑 خطة الإنقاذ","")+tb("plan","📅 خطة النهارده","")+tb("exam","🏁 امتحان شامل","")+tb("words","🔤 كلمات الامتحان","")+'<button type="button" class="btn" data-ex="5">⚡ تحدي 5 دقايق</button>'+tb("sos","🫶 أنا مضغوط","")+tb("fav","⭐ المحفوظات","")+'<button type="button" class="btn" data-m="set" data-id="">⚙️ إعدادات</button></div>'}
 function exintro(){return'<div class="tip">20 سؤال بالإنجليزي من كل المواد، ومعاك 30 دقيقة.<small>الأسئلة اللي هتغلط فيها بتتحفظ في "راجع غلطاتك".</small></div><button type="button" class="btn" data-ex="1">ابدأ الامتحان</button>'}
-function row(en,ar,df){return'<p class="m" style="margin:10px 0"><button type="button" class="chip" style="padding:3px 10px" data-sp="'+esc(en)+'">🔊</button> <b dir="ltr" style="color:var(--accent)">'+esc(en)+'</b> — '+esc(ar)+(df?'<br><span dir="ltr">'+hl(df)+'</span>':'')+'</p>'}
+function row(en,ar,df){return'<p class="m" style="margin:10px 0"><button type="button" class="chip" style="padding:3px 10px" data-sp="'+esc(en)+'">🔊</button> '+sbtn("t:"+en)+' <b dir="ltr" style="color:var(--accent)">'+esc(en)+'</b> — '+esc(ar)+(df?'<br><span dir="ltr">'+hl(df)+'</span>':'')+'</p>'}
 var EW=[["Which of the following…?","أي مما يلي…؟"],["…is NOT…","…ليس… (انتبه، السؤال بيطلب الغلط!)"],["Except","ما عدا"],["Best describes","أفضل وصف"],["Is defined as","يُعرَّف بأنه"],["Refers to","يشير إلى"],["True / False","صح / خطأ"],["Increase / Decrease","يزيد / يقل"],["Equal to","يساوي"],["Greater than / Less than","أكبر من / أقل من"],["Main / Primary","الرئيسي"],["Difference between","الفرق بين"],["Example","مثال"],["Purpose","الغرض"],["Result","النتيجة"],["Advantage","الميزة"],["Disadvantage","العيب"],["Explain","اشرح"],["Define","عرّف"],["List","اذكر"],["Compare","قارن"],["Calculate","احسب"],["Choose the correct answer","اختار الإجابة الصحيحة"],["Complete the sentence","كمّل الجملة"]];
 function words(){return'<p class="m">كلمات بتتكرر في أسئلة الامتحان. دوس 🔊 تسمع النطق.</p>'+EW.map(function(x){return row(x[0],x[1],"")}).join("")}
 function start(d){var a=SH[d.id];return a?'<ul style="margin:0;padding-inline-start:20px">'+a.map(function(x){return'<li style="margin:8px 0">'+esc(x)+'</li>'}).join("")+'</ul>':""}
@@ -317,9 +458,9 @@ function openM(t,f){M.f=f;document.getElementById("mt").textContent=t;document.g
 function closeM(){M.f=null;QS=null;FC=null;document.getElementById("md").classList.remove("open");document.body.style.overflow=""}
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&M.f){closeM();route(true)}});
 function KG(){try{return JSON.parse(localStorage.getItem("known")||"{}")}catch(e){return{}}}
-function setK(id,t,v){var k=KG();if(v)k[id+"|"+t]=1;else delete k[id+"|"+t];try{localStorage.setItem("known",JSON.stringify(k))}catch(e){}}
+function setK(id,t,v){var k=KG(),S=LG("srs","{}"),e=S[id+"|"+t]||{n:0},G=[1,3,7,14,30];if(v)k[id+"|"+t]=1;else delete k[id+"|"+t];e.n=v?Math.min(e.n+1,4):0;e.d=dstr(G[e.n]*(v?1:0));S[id+"|"+t]=e;LS("srs",S);try{localStorage.setItem("known",JSON.stringify(k))}catch(x){}touch()}
 function kn(id){var k=KG();return TM[id].filter(function(x){return k[id+"|"+x[0]]}).length}
-function fo(id){var k=KG(),ix=TM[id].map(function(_,i){return i}),u=ix.filter(function(i){return!k[id+"|"+TM[id][i][0]]}),y=ix.filter(function(i){return k[id+"|"+TM[id][i][0]]});return sh(u).concat(sh(y))}
+function fo(id){var S=LG("srs","{}"),t=dstr(0),ix=TM[id].map(function(_,i){return i}),u=ix.filter(function(i){var s=S[id+"|"+TM[id][i][0]];return!s||s.d<=t}),y=ix.filter(function(i){return u.indexOf(i)<0});return sh(u).concat(sh(y))}
 function fbtn(d){return TM[d.id]?'<button type="button" class="btn" data-fc="'+d.id+'">🃏 Flashcards | كروت المصطلحات (عرفت '+kn(d.id)+' من '+TM[d.id].length+')</button>':""}
 function rescue(){if(!EXAM_DATE)return"";var st=new Date("2026-12-11T00:00:00"),k=Math.max(0,Math.floor((new Date()-st)/864e5)),tot=Math.ceil((new Date(EXAM_DATE)-st)/864e5),S=DATA.slice().sort(byEx),per=Math.max(1,Math.ceil(S.length/Math.max(1,tot-3))),nd=Math.ceil(S.length/per),h;
 if(k<nd)h='النهارده ركّز على: '+S.slice(k*per,k*per+per).map(function(x){return'<a class="hl" style="text-decoration:underline" href="#'+x.id+'">'+esc(x.s)+'</a>'}).join(" + ")+'<small>اتبع الترتيب: 1) ابدأ من هنا 2) كروت المصطلحات 3) الكويز 4) راجع غلطاتك</small>';
@@ -333,9 +474,9 @@ return bk+'<section><h2>كارت '+(FC.i+1)+' من '+FC.o.length+'</h2><button t
 setInterval(function(){if(!QS||!QS.end)return;var r=Math.max(0,Math.round((QS.end-Date.now())/1000)),t=document.getElementById("qt");if(t)t.textContent="⏱️ "+Math.floor(r/60)+":"+("0"+r%60).slice(-2);if(r<=0&&QS.i<QS.Q.length){QS.i=QS.Q.length;route(true)}},1000);
 function qbtn(d){return QZ[d.id]?'<button type="button" class="btn" data-qz="'+d.id+'">🧠 Quiz | اختبار</button>':""}
 function qz(){var Q=QS.Q,d=DATA.filter(function(x){return x.id===QS.id})[0],bk='';
-if(QS.i>=Q.length)return bk+'<section><h2>النتيجة</h2><div class="tip">'+QS.s+' من '+Q.length+(QS.s===Q.length?' 🎉':' 💪')+'<small>أسئلة عامة للتدريب، مش بديل للمحاضرات.</small></div>'+(d?'<button type="button" class="btn" data-qz="'+d.id+'">🔁 جرّب تاني</button>'+qrbtn(d.id):'')+'</section>';
+if(QS.i>=Q.length)return bk+'<section><h2>النتيجة</h2><div class="tip">'+QS.s+' من '+Q.length+(QS.s===Q.length?' 🎉':' 💪')+'<small>'+msg(QS.s,Q.length)+'</small></div>'+share('جبت '+QS.s+' من '+Q.length+' في كويز دليل طالب تجارة إنجلش، شوف هتجيب كام 😎')+(d?'<button type="button" class="btn" data-qz="'+d.id+'">🔁 جرّب تاني</button>'+qrbtn(d.id):'')+'</section>';
 var x=Q[QS.i];
-return bk+'<section><h2>سؤال '+(QS.i+1)+' من '+Q.length+'</h2>'+(QS.end?'<small id="qt" class="m"></small> ':'')+(QS.id==="exam"?'<span class="m">'+esc(x.sn)+'</span>':'')+'<button type="button" class="btn" data-sp="'+esc(x.q)+'">🔊 Listen</button><p class="t en">'+hl(x.q)+'</p>'+x.o.map(function(o,k){var c="";if(QS.p!==null)c=k===x.a?" ok":(k===QS.p?" no":"");return '<button type="button" class="qo en'+c+'" data-o="'+k+'"'+(QS.p!==null?" disabled":"")+'>'+esc(o)+'</button>'}).join("")+(QS.p!==null?'<button type="button" class="btn" data-nx="1">'+(QS.i+1<Q.length?"التالي ←":"شوف النتيجة")+'</button>':"")+'</section>'}
+return bk+'<section><h2>سؤال '+(QS.i+1)+' من '+Q.length+'</h2>'+(QS.end?'<small id="qt" class="m"></small> ':'')+(QS.id==="exam"?'<span class="m">'+esc(x.sn)+'</span>':'')+'<button type="button" class="btn" data-sp="'+esc(x.q)+'">🔊 Listen</button><p class="t en">'+hl(x.q)+'</p>'+x.o.map(function(o,k){var c="";if(QS.p!==null)c=k===x.a?" ok":(k===QS.p?" no":"");return '<button type="button" class="qo en'+c+'" data-o="'+k+'"'+(QS.p!==null?" disabled":"")+'>'+esc(o)+'</button>'}).join("")+(QS.p!==null?'<div class="tip">'+expl(x)+'</div><button type="button" class="btn" data-nx="1">'+(QS.i+1<Q.length?"التالي ←":"شوف النتيجة")+'</button>':"")+'</section>'}
 function plan(){
 var all=[],dt=today();
 DATA.slice().sort(byEx).forEach(function(d){d.v.concat(d.e,d.q).forEach(function(i){all.push({i:i,s:d.s})})});
@@ -344,21 +485,23 @@ var todo=all.filter(function(a){return !DONE[a.i.u]}),dn=all.filter(function(a){
 if(!todo.length)return '<div class="tip">🎉 خلصت كل المحتوى المتاح!</div>';
 var D=EXAM_DATE?Math.max(1,Math.ceil((new Date(EXAM_DATE)-new Date())/864e5)):7,goal=Math.max(1,Math.ceil((todo.length+dn)/D)),left=Math.max(0,goal-dn);
 return '<div class="tip">📅 خطة النهارده: '+goal+' حاجات<small>خلصت النهارده '+dn+' من '+goal+(left?"":" ✅ برافو، هدف النهارده اتحقق")+'</small>'+(left?'<div class="grid">'+todo.slice(0,left).map(function(a){return card(Object.assign({},a.i,{c:a.s}))}).join("")+'</div>':"")+'</div>'}
+function hits(d,t){var r=(TM[d.id]||[]).filter(function(x){return(x[0]+" "+x[1]+" "+x[2]).toLowerCase().indexOf(t)>-1}).slice(0,6),s=d.e.filter(function(x){var u=SUM[x.u];return u&&(u[0]+u[1].replace(/<[^>]*>/g," ")).toLowerCase().indexOf(t)>-1});return(r.length?'<h3>📖 مصطلحات</h3>'+r.map(function(x){return row(x[0],x[1],x[2])}).join(""):"")+(s.length?'<h3>📝 ملخصات فيها الكلمة دي</h3><div class="grid">'+s.map(card).join("")+'</div>':"")}
 function home(){
 sub.textContent="كل مواد تجارة إنجلش في مكان واحد. اختار المادة أو دوّر بالاسم.";
 q.style.display="";
 var term=q.value.trim().toLowerCase();
 if(term){
 var html="",n=0;
-DATA.forEach(function(d){var out=blocks(d,term);if(!out)return;n++;
+DATA.forEach(function(d){var out=blocks(d,term)+hits(d,term);if(!out)return;n++;
 html+='<section><h2><a class="hl" href="#'+d.id+'">'+esc(d.s)+'</a></h2><span class="m"> '+(d.g==="عملي"?"مادة عملية":"مادة نظرية")+'</span>'+out+'</section>'});
 view.innerHTML=n?html:'<p class="none">مفيش نتايج للبحث ده.</p>';return}
 view.innerHTML=hero()+tools()+share('ذاكر معايا من دليل طالب تجارة إنجلش 📚')+[["عملي","مواد عملية"],["نظري","مواد نظرية"]].map(function(g){
 return '<section><h2>'+g[1]+'</h2><div class="sgrid">'+DATA.filter(function(d){return d.g===g[0]}).sort(byEx).map(subjectCard).join("")+'</div></section>'}).join("")}
 function subject(d){
+try{localStorage.setItem("last",d.id)}catch(e){}
 q.style.display="none";
 sub.textContent=d.g==="عملي"?"مادة عملية":"مادة نظرية";
-view.innerHTML='<a class="back" href="./">← كل المواد</a><section><h2>'+esc(d.s)+'</h2>'+tip(d)+share('ذاكر '+d.s+' من دليل طالب تجارة إنجلش 📚')+'<div class="tools">'+tb("st","🌱 ابدأ من هنا",d.id)+tb("gl","📖 القاموس",d.id)+fbtn(d)+qbtn(d)+qrbtn(d.id)+'</div>'+blocks(d,"")+'</section>'}
+view.innerHTML='<a class="back" href="./">← كل المواد</a><section><h2>'+esc(d.s)+'</h2>'+tip(d)+share('ذاكر '+d.s+' من دليل طالب تجارة إنجلش 📚')+'<div class="tools">'+tb("st","🌱 ابدأ من هنا",d.id)+tb("gl","📖 القاموس",d.id)+tb("en","🌙 ليلة الامتحان",d.id)+(FD[d.id]?tb("df","⚖️ الفروق",d.id):"")+(ES[d.id]?tb("es","✍️ أسئلة مقالي",d.id):"")+fbtn(d)+qbtn(d)+qrbtn(d.id)+'</div>'+blocks(d,"")+'</section>'}
 function route(keep){
 var id=location.hash.replace("#",""),d=DATA.filter(function(x){return x.id===id})[0];
 if(d){subject(d);document.title=d.s+" | دليل طالب تجارة إنجلش"}else{home();document.title="دليل طالب تجارة إنجلش"}
@@ -370,8 +513,12 @@ document.addEventListener("click",function(e){
 if(e.target.id==="md"||e.target.closest("[data-cm]")||e.target.closest("[data-qb]")){closeM();route(true);return}
 var sm=e.target.closest("[data-sum]");if(sm){e.preventDefault();var sk=sm.getAttribute("data-sum");openM(SUM[sk][0],function(){return SUM[sk][1]});return}
 var tw=e.target.closest(".tw");if(tw){toast(tw.textContent+" = "+tw.getAttribute("data-tw"));return}
-var mb=e.target.closest("[data-m]");if(mb){var mk2=mb.getAttribute("data-m"),dd=DATA.filter(function(x){return x.id===mb.getAttribute("data-id")})[0],T={prog:["📈 تقدمي",overall],resc:["🚑 خطة الإنقاذ",rescue],plan:["📅 خطة النهارده",plan],exam:["🏁 امتحان شامل",exintro],words:["🔤 كلمات الامتحان",words],st:["🌱 ابدأ من هنا",function(){return start(dd)}],gl:["📖 قاموس المصطلحات",function(){return gl(dd)}]}[mk2];openM(T[0],T[1]);return}
-var ea=e.target.closest("[data-ex]");if(ea){QS={id:"exam",i:0,s:0,p:null,Q:mkExam(),end:Date.now()+1800000};openM("🏁 Final Exam",qz);return}
+var fv=e.target.closest("[data-fv]");if(fv){var F=FV(),k=fv.getAttribute("data-fv");if(F[k])delete F[k];else F[k]=1;LS("fav",F);route(true);return}
+var th=e.target.closest("[data-th]");if(th){var v=th.getAttribute("data-th");if(v==="auto")document.documentElement.removeAttribute("data-t");else document.documentElement.setAttribute("data-t",v);try{localStorage.setItem("theme",v)}catch(x){}return}
+var sv=e.target.closest("[data-sv]");if(sv){try{localStorage.setItem("why",document.getElementById("why").value.trim())}catch(x){}toast("اتحفظت 💚");route(true);return}
+var bk=e.target.closest("[data-bk]");if(bk){var ta=document.getElementById("bk");if(bk.getAttribute("data-bk")==="out"){var o={};KEYS.forEach(function(k){var v=localStorage.getItem(k);if(v!==null)o[k]=v});ta.value=JSON.stringify(o);ta.select();try{navigator.clipboard.writeText(ta.value);toast("اتنسخ ✅")}catch(x){}}else{try{var o2=JSON.parse(ta.value);KEYS.forEach(function(k){if(o2[k]!=null)localStorage.setItem(k,o2[k])});toast("اتستورد ✅");setTimeout(function(){location.reload()},800)}catch(x){toast("الكود مش صحيح")}}return}
+var mb=e.target.closest("[data-m]");if(mb){var mk2=mb.getAttribute("data-m"),dd=DATA.filter(function(x){return x.id===mb.getAttribute("data-id")})[0],T={prog:["📈 تقدمي",overall],resc:["🚑 خطة الإنقاذ",rescue],plan:["📅 خطة النهارده",plan],exam:["🏁 امتحان شامل",exintro],words:["🔤 كلمات الامتحان",words],st:["🌱 ابدأ من هنا",function(){return start(dd)}],gl:["📖 قاموس المصطلحات",function(){return gl(dd)}],en:["🌙 ليلة الامتحان",function(){return night(dd)}],df:["⚖️ الفروق",function(){return diff(dd)}],es:["✍️ أسئلة مقالي",function(){return essay(dd)}],fav:["⭐ المحفوظات",favs],sos:["🫶 أنا مضغوط",sos],set:["⚙️ إعدادات",setg]}[mk2];openM(T[0],T[1]);return}
+var ea=e.target.closest("[data-ex]");if(ea){var f5=+ea.getAttribute("data-ex")===5;QS={id:"exam",i:0,s:0,p:null,Q:f5?mkExam().slice(0,5):mkExam(),end:Date.now()+(f5?300000:1800000)};openM(f5?"⚡ تحدي 5 دقايق":"🏁 Final Exam",qz);return}
 var qr=e.target.closest("[data-qr]");if(qr){var rid=qr.getAttribute("data-qr"),ws=(WG()[rid]||[]).slice(0,10);if(ws.length){QS={id:rid,i:0,s:0,p:null,Q:sh(mk(rid,ws))};openM("🔁 راجع غلطاتك",qz)}return}
 var fa=e.target.closest("[data-fc]");if(fa){var fid=fa.getAttribute("data-fc");FC={id:fid,o:fo(fid),i:0,f:false};openM("🃏 Flashcards",fcv);return}
 var sp=e.target.closest("[data-sp]");if(sp){try{var ut=new SpeechSynthesisUtterance(sp.getAttribute("data-sp"));ut.lang="en-US";ut.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(ut)}catch(x){}return}
@@ -392,7 +539,7 @@ try{history.pushState(null,"",location.pathname+location.search)}catch(err){loca
 route()});
 var P={m:0,left:1500,run:false},pm=document.getElementById("pm"),pt=document.getElementById("pt"),pp=document.getElementById("pp");
 function pshow(){var m=Math.floor(P.left/60),x=P.left%60;pt.textContent=(m<10?"0":"")+m+":"+(x<10?"0":"")+x;pm.textContent=P.m?"راحة ☕":"مذاكرة 📖";pp.textContent=P.run?"⏸":"▶"}
-setInterval(function(){if(!P.run)return;P.left--;if(P.left<=0){P.m=P.m?0:1;P.left=P.m?300:1500;try{navigator.vibrate&&navigator.vibrate(400)}catch(e){}}pshow()},1000);
+var TS=0;setInterval(function(){if(!P.run)return;if(!P.m){TS++;if(TS%10===0){var l=LG("tm","{}"),k=dstr(0);l[k]=(l[k]||0)+10;LS("tm",l)}}P.left--;if(P.left<=0){P.m=P.m?0:1;P.left=P.m?300:1500;try{navigator.vibrate&&navigator.vibrate(400)}catch(e){}}pshow()},1000);
 pp.addEventListener("click",function(){P.run=!P.run;pshow()});
 document.getElementById("pr").addEventListener("click",function(){P.run=false;P.m=0;P.left=1500;pshow()});
 pshow();
